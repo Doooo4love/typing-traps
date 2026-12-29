@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typing-traps"
+version = "0.1.0"
+description = "Scan Python for typing mistakes: literal/annotation mismatches, None defaults, subscripted isinstance, uncheckable protocols, blanket type: ignore, redundant unions, single-use TypeVars"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+typing-traps = "typing_traps.cli:main"
+
+[tool.setuptools]
+packages = ["typing_traps"]
